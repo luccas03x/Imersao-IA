@@ -16,22 +16,6 @@ Fiz esses projetos acompanhando as aulas da **Imersão IA (2ª edição)**, da *
 | 4 | [**Criando seu próprio chatbot com a Gemini API no Google Colab**](aula-04-chatbot-com-a-gemini-api/) | Notebook de um chatbot com histórico de conversa |
 | 5 | [**Criando um sistema para busca em documentos usando embeddings e a Gemini API**](aula-05-busca-em-documentos-com-embeddings/) | Notebook que busca o trecho certo de um manual com embeddings e reescreve com o Gemini |
 
-## 📂 Onde está o código
-
-```
-aula-01-mergulhando-no-gemini/
-└── samurai-tours/          index.html, style.css, script.js
-aula-02-engenharia-de-prompt/
-├── fibonacci.ts
-└── aula_02.ipynb
-aula-03-parametros-do-google-ai-studio/
-└── aula_03.ipynb
-aula-04-chatbot-com-a-gemini-api/
-└── aula_04.ipynb
-aula-05-busca-em-documentos-com-embeddings/
-└── aula_05.ipynb
-```
-
 ## ▶️ Como executar
 
 Os notebooks foram feitos no **Google Colab**:
